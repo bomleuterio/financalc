@@ -1273,4 +1273,117 @@ export const IN_DEPTH_POSTS: Record<string, { title: string; date: string; conte
       </div>
     ),
   },
+
+  'student-loans-pay-off-or-invest': {
+    title: 'Student Loans: Pay Them Off Early or Invest the Difference?',
+    date: 'Dec 1, 2026',
+    content: (
+      <div className="space-y-4 text-sm leading-relaxed">
+        <p>
+          If you have $200 a month to spare and a student loan, you have two good options: send it to the loan or
+          invest it. The right answer depends on your loan&apos;s interest rate, the type of loan, and what you
+          could otherwise do with the money. Work through the five questions below in order — the first
+          &quot;yes&quot; usually settles it.
+        </p>
+
+        <h2 className={h2}>Question 1: Are you pursuing loan forgiveness?</h2>
+        <p>
+          If you are working toward Public Service Loan Forgiveness (PSLF), which forgives the remaining federal
+          balance after 120 qualifying monthly payments, extra payments generally don&apos;t get you there any
+          faster — they just shrink the amount that would have been forgiven. The same logic applies to
+          income-driven repayment plans that forgive a balance after a set number of years. If forgiveness is
+          realistic for you, pay what is required and put spare money elsewhere.
+        </p>
+        <p>
+          Federal repayment options are also changing. A 2025 law created a new Repayment Assistance Plan for loans
+          made on or after July 1, 2026, and is phasing out several older income-driven plans. Which plans you can
+          use depends on when your loans were made, so check your options on{' '}
+          <span className="font-medium">studentaid.gov</span> before making a long-term plan.
+        </p>
+
+        <h2 className={h2}>Question 2: Are you capturing your full employer match?</h2>
+        <p>
+          A 401(k) match beats almost any loan payoff. With a 50% match, $200 a month of your money becomes $300
+          invested. At an example 7% average annual return, that grows to about <strong>$51,925</strong> in ten years,
+          versus <strong>$34,617</strong> for $200 a month without the match. No student loan rate comes close to an
+          instant 50% return, so contribute enough to get the full match before paying any loan early.
+        </p>
+
+        <h2 className={h2}>Question 3: Is the rate high — roughly 7% or more?</h2>
+        <p>
+          Paying down a loan earns exactly its interest rate, guaranteed and tax-free. Investing has historically
+          earned more on average over long periods, but with no guarantee and with years of losses along the way.
+          To see the trade-off, compare two people with the same $30,000 loan who each have $525.58 a month to
+          spend on it:
+        </p>
+        <ul className={list}>
+          <li><strong>The prepayer</strong> pays $525.58 a month until the loan is gone, then invests the full $525.58 every month until year 10.</li>
+          <li><strong>The investor</strong> makes the standard 10-year payment of $325.58 and invests the other $200 every month.</li>
+        </ul>
+        <p>On a 5.5% loan, the prepayer is debt-free in 67 months instead of 120 and pays $4,859 of interest instead of $9,069. Here is what each has invested at the end of year 10:</p>
+        <DataTable
+          head={['Average investment return', 'Prepayer', 'Investor', 'Who’s ahead']}
+          rows={[
+            ['3%', '$30,151', '$27,948', 'Prepayer by $2,203'],
+            ['5.5%', '$31,902', '$31,902', 'Even'],
+            ['7%', '$33,015', '$34,617', 'Investor by $1,602'],
+            ['9%', '$34,577', '$38,703', 'Investor by $4,125'],
+          ]}
+        />
+        <p>
+          The break-even is exact: when investments earn the same rate as the loan, both strategies end in the same
+          place. Investing wins only if returns beat the loan rate — and the investor carries the risk that they
+          don&apos;t. That is why higher-rate loans, often private loans, are usually worth paying down first. With
+          an example 7% return, the comparison changes with the loan rate:
+        </p>
+        <DataTable
+          head={['Loan rate', 'Interest saved by prepaying', 'Who’s ahead at year 10']}
+          rows={[
+            ['3.5%', '$2,550', 'Investor by $3,566'],
+            ['5.5%', '$4,210', 'Investor by $1,602'],
+            ['8.5%', '$6,997', 'Prepayer by $1,717'],
+          ]}
+        />
+        <p className="text-muted-foreground">
+          These figures assume steady returns, monthly compounding, and no taxes on investment gains; money invested
+          in a taxable account would trail these numbers.
+        </p>
+
+        <h2 className={h2}>Question 4: Does the interest deduction change your real rate?</h2>
+        <p>
+          You may be able to deduct up to $2,500 of student loan interest a year as an adjustment to income, even if
+          you don&apos;t itemize. It phases out at higher incomes and isn&apos;t available to married couples filing
+          separately — check IRS Topic 456 for the current limits. In the first year of a $30,000 loan at 5.5%,
+          interest is about $1,592, all of which could be deductible. If you&apos;re in the 22% bracket, that
+          deduction lowers your effective rate from 5.5% to about 4.3%; an 8.5% private loan becomes about 6.6%.
+          Use the lower, after-tax rate when you compare against investing.
+        </p>
+
+        <h2 className={h2}>Question 5: What would make you sleep better?</h2>
+        <p>
+          The table shows that, at typical rates, the financial difference over ten years is a few thousand dollars
+          either way. Being debt-free years sooner has real value: lower required payments if you lose your job,
+          more room in your budget for a home, and less stress. If being out of debt matters more to you than
+          a possible gain, prepaying is a perfectly reasonable choice. Many people split the difference — for
+          example, half to the loan and half to investments.
+        </p>
+
+        <h2 className={h2}>If you decide to prepay</h2>
+        <ul className={list}>
+          <li>Keep an emergency fund first, so a surprise expense doesn&apos;t go on a credit card at a much higher rate.</li>
+          <li>Target the highest-rate loan first if you have several.</li>
+          <li>Ask your servicer to apply extra payments to principal, not to advance your next due date.</li>
+          <li>Be cautious about refinancing federal loans into a private loan: you give up federal options such as income-driven repayment and forgiveness programs.</li>
+        </ul>
+        <p>
+          Model your own loan and extra payments in the{' '}
+          <Link href="/calculators/student-loan" className={link}>student loan calculator</Link>. For the broader
+          order of priorities across all debts, see{' '}
+          <Link href="/blog/pay-off-debt-or-invest" className={link}>pay off debt or invest?</Link>, and for how
+          long-term returns compound, see{' '}
+          <Link href="/blog/how-compound-growth-builds-wealth" className={link}>how compound growth builds wealth</Link>.
+        </p>
+      </div>
+    ),
+  },
 };

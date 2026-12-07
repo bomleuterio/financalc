@@ -9,6 +9,12 @@ export interface BlogPostMeta {
 // Newest first. Posts merged into others are redirected in next.config.ts.
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'student-loans-pay-off-or-invest',
+    title: 'Student Loans: Pay Them Off Early or Invest the Difference?',
+    excerpt: 'Five questions that settle it, with a side-by-side of prepaying versus investing $200 a month at four rates of return.',
+    date: 'Dec 1, 2026',
+  },
+  {
     slug: 'how-long-should-a-car-loan-be',
     title: 'How Long Should a Car Loan Be? 36 to 84 Months Compared',
     excerpt: 'The same $30,000 loan over five terms: what a lower payment costs in interest, and how long each term leaves you owing more than the car is worth.',
