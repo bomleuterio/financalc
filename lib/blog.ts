@@ -9,6 +9,12 @@ export interface BlogPostMeta {
 // Newest first. Posts merged into others are redirected in next.config.ts.
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: 'capital-gains-tax-basics',
+    title: 'Capital Gains Tax Basics: Holding Periods, the 0% Bracket, and Tax-Loss Harvesting',
+    excerpt: 'Five rules that decide what you owe when you sell an investment, each worked through with 2026 federal figures.',
+    date: 'Dec 14, 2026',
+  },
+  {
     slug: 'student-loans-pay-off-or-invest',
     title: 'Student Loans: Pay Them Off Early or Invest the Difference?',
     excerpt: 'Five questions that settle it, with a side-by-side of prepaying versus investing $200 a month at four rates of return.',

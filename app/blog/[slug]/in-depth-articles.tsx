@@ -1386,4 +1386,138 @@ export const IN_DEPTH_POSTS: Record<string, { title: string; date: string; conte
       </div>
     ),
   },
+
+  'capital-gains-tax-basics': {
+    title: 'Capital Gains Tax Basics: Holding Periods, the 0% Bracket, and Tax-Loss Harvesting',
+    date: 'Dec 14, 2026',
+    content: (
+      <div className="space-y-4 text-sm leading-relaxed">
+        <p>
+          When you sell an investment for more than you paid, the profit is a capital gain, and how much tax you
+          owe on it can range from nothing to more than a third of the gain. The difference comes down to a few rules
+          you can plan around. This guide covers five of them, with 2026 federal figures from IRS Revenue Procedure
+          2025-32.
+        </p>
+        <p className="text-muted-foreground">
+          The examples use the standard deduction and count only federal income tax unless stated. State taxes are
+          not included.
+        </p>
+
+        <h2 className={h2}>Rule 1: Holding for more than a year changes the rate</h2>
+        <p>
+          A gain on something you held <strong>one year or less</strong> is short-term and taxed like wages, at your
+          ordinary income tax rate. Held <strong>more than one year</strong>, it is long-term and taxed at 0%, 15%, or
+          20%. A single filer with a $60,000 salary who sells for a $20,000 profit pays:
+        </p>
+        <DataTable
+          head={['', 'Short-term', 'Long-term']}
+          rows={[
+            ['Federal tax on the $20,000 gain', '$3,750.00', '$2,167.50'],
+            ['Effective rate on the gain', '18.8%', '10.8%'],
+          ]}
+        />
+        <p>
+          Timing alone saves $1,582.50. For a single filer earning $100,000, waiting from month 11 to month 13 on a
+          $15,000 gain cuts the tax from $3,300 to $2,250. If a sale is close to the one-year mark, check the purchase
+          date before you sell.
+        </p>
+
+        <h2 className={h2}>Rule 2: Long-term rates depend on your total taxable income</h2>
+        <p>
+          The 0%, 15%, and 20% rates aren&apos;t chosen by the size of the gain alone. Your gain is stacked on top of
+          your other taxable income (after deductions), and each slice is taxed at the rate for the band it lands in:
+        </p>
+        <DataTable
+          head={['Rate', 'Single', 'Married filing jointly', 'Head of household']}
+          rows={[
+            ['0%', 'Up to $49,450', 'Up to $98,900', 'Up to $66,200'],
+            ['15%', '$49,450 – $545,500', '$98,900 – $613,700', '$66,200 – $579,600'],
+            ['20%', 'Over $545,500', 'Over $613,700', 'Over $579,600'],
+          ]}
+        />
+        <p>
+          That&apos;s why the $20,000 gain in Rule 1 was taxed at an effective 10.8% rather than 15%: the seller&apos;s
+          taxable salary was $43,900, so the first $5,550 of the gain still fit in the 0% band.
+        </p>
+
+        <h2 className={h2}>Rule 3: The 0% bracket is real — and you can plan for it</h2>
+        <p>
+          Take a married couple filing jointly with $70,000 of other income, such as part-time work and pension
+          income. After the $32,200 standard deduction, their taxable income is $37,800, leaving $61,100 of room in the
+          0% band:
+        </p>
+        <DataTable
+          head={['Long-term gain they realize', 'Federal tax', 'Effective rate']}
+          rows={[
+            ['$30,000', '$0', '0%'],
+            ['$61,100', '$0', '0%'],
+            ['$80,000', '$2,835', '3.5%'],
+          ]}
+        />
+        <p>
+          Only the $18,900 above the band is taxed, at 15%. Couples in a low-income year — early retirement, a
+          sabbatical, or between jobs — can sell appreciated investments and immediately buy them back to reset
+          their cost basis at no federal tax, a strategy sometimes called <strong>tax-gain harvesting</strong>. Unlike
+          losses, gains aren&apos;t subject to the wash-sale rule described below.
+        </p>
+
+        <h2 className={h2}>Rule 4: Losses offset gains — and up to $3,000 of other income</h2>
+        <p>
+          Capital losses first cancel out capital gains. Suppose a single filer earning $100,000 has a $10,000
+          short-term gain and also holds a different investment that is down $6,000. Selling the loser —{' '}
+          <strong>tax-loss harvesting</strong> — leaves a net gain of $4,000:
+        </p>
+        <ul className={list}>
+          <li>Tax on the $10,000 short-term gain alone: $2,200</li>
+          <li>Tax on the $4,000 net gain after harvesting: $880</li>
+          <li><strong>Federal tax saved: $1,320</strong></li>
+        </ul>
+        <p>
+          If losses exceed gains, up to $3,000 a year ($1,500 if married filing separately) can offset ordinary
+          income; for this filer in the 22% bracket, that is worth $660. Any remaining loss carries forward to future
+          years with no expiration.
+        </p>
+        <p>
+          <strong>Watch the wash-sale rule.</strong> If you buy the same or a &quot;substantially identical&quot;
+          investment within 30 days before or after selling it at a loss, the loss is disallowed for now (it&apos;s
+          added to the cost of the new shares instead). Many investors switch to a similar but not identical fund
+          for 31 days. Purchases in your other accounts, including an IRA, can trigger the rule too.
+        </p>
+
+        <h2 className={h2}>Rule 5: High earners may owe an extra 3.8%</h2>
+        <p>
+          The net investment income tax adds 3.8% on investment income for people whose modified adjusted gross
+          income exceeds $200,000 (single) or $250,000 (married filing jointly). Those thresholds are not adjusted for
+          inflation. A single filer with a $250,000 salary and a $50,000 long-term gain owes $7,500 at the 15% rate
+          plus $1,900 of net investment income tax: $9,400, or 18.8% of the gain. The{' '}
+          <Link href="/calculators/capital-gains" className={link}>capital gains calculator</Link> covers the 0%, 15%,
+          and 20% rates but not this surtax, so add it if it applies to you.
+        </p>
+
+        <h2 className={h2}>Gains that follow different rules</h2>
+        <ul className={list}>
+          <li><strong>Investments in retirement accounts</strong> such as a 401(k) or IRA aren&apos;t taxed when you sell inside the account; traditional-account withdrawals are taxed as ordinary income, and qualified Roth withdrawals aren&apos;t taxed.</li>
+          <li><strong>Selling your home:</strong> if you meet the ownership and use tests, you can exclude up to $250,000 of gain ($500,000 for married couples filing jointly).</li>
+          <li><strong>Collectibles</strong> such as art, coins, and precious metals can be taxed at up to 28% when held long-term.</li>
+          <li><strong>State income taxes</strong> generally apply to capital gains too, often at ordinary rates.</li>
+        </ul>
+
+        <h2 className={h2}>Before you sell: a checklist</h2>
+        <ol className="list-decimal list-inside space-y-2 ml-2">
+          <li>Check the purchase date — is the gain long-term yet?</li>
+          <li>Estimate your taxable income for the year, and see how much of the gain fits in the 0% or 15% band.</li>
+          <li>Look for losing positions you could sell to offset the gain, and avoid repurchasing them for 31 days.</li>
+          <li>Consider spreading a large sale across two tax years if that keeps more of it in a lower band.</li>
+          <li>If your income is above $200,000 single or $250,000 joint, include the 3.8% surtax in your estimate.</li>
+        </ol>
+        <p>
+          Run your own sale through the{' '}
+          <Link href="/calculators/capital-gains" className={link}>capital gains calculator</Link>, and see{' '}
+          <Link href="/blog/how-tax-brackets-work-2026" className={link}>how tax brackets really work</Link> for how
+          your ordinary income is taxed. For anything beyond a simple sale, a tax professional can confirm the
+          details for your situation.
+        </p>
+      </div>
+    ),
+  },
 };
